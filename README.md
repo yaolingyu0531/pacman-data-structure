@@ -127,6 +127,12 @@ java -Djava.awt.headless=true -Dpacman.noSound=true -cp out GameSmokeTest
 java -Djava.awt.headless=true -Dpacman.noSound=true -cp out UiRenderTest doc/screenshots/game-screen.png
 ```
 
+## 答辩视频模板
+
+- [答辩视频模板（Word）](doc/答辩视频模板.docx)：含 5 分 30 秒分镜表、口播逐字稿、3 分钟压缩版、PPT 顺序、答辩备问和录制检查清单
+- [答辩视频 PPT 模板](doc/答辩视频PPT模板.pptx)：7 页 16:9 幻灯片，每页带演讲者备注，可直接修改后录屏
+- PDF 预览：[答辩视频模板](doc/答辩视频模板.pdf)、[答辩视频 PPT 模板](doc/答辩视频PPT模板.pdf)
+
 ## 目录结构
 
 ```text
@@ -138,7 +144,7 @@ java -Djava.awt.headless=true -Dpacman.noSound=true -cp out UiRenderTest doc/scr
 │   ├── model/        # 地图、豆子、Pacman、Ghost、排行榜、撤销栈
 │   └── view/         # Swing 界面：地图、角色、排行榜、技能树
 ├── tests/            # DataStructureTests / GameSmokeTest / UiRenderTest
-├── doc/              # 课程设计报告 + 运行截图
+├── doc/              # 课程设计报告 + 答辩视频模板 + 运行截图
 ├── images/           # Pac-Man、幽灵与技能图标
 ├── sounds/           # 背景音乐
 ├── scripts/          # Windows、Linux / macOS 的编译 / 运行 / 测试脚本
