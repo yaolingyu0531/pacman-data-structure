@@ -140,9 +140,17 @@ public class DataStructureTests {
         System.out.println("PASS MyTree");
 
         SkillTree skillTree = new SkillTree();
-        check(skillTree.getTree().getNodeCount() == 6, "技能树节点数不正确");
-        check(skillTree.getTree().getDepth() == 4, "技能树深度不正确");
-        check(skillTree.getTree().getLeafCount() == 2, "技能树叶子数不正确");
+        check(skillTree.getTree().getNodeCount() == 7, "技能树节点数不正确");
+        check(skillTree.getTree().getDepth() == 3, "技能树深度不正确");
+        check(skillTree.getTree().getLeafCount() == 4, "技能树叶子数不正确");
+        check(skillTree.getHotkeySkill(1).name.equals(SkillTree.SPEED), "技能树快捷键1不正确");
+        check(skillTree.getLevel(SkillTree.SPEED) == 0 && skillTree.getLevel(SkillTree.SCORE_BONUS) == 0, "初始技能等级不正确");
+        check(!skillTree.canUpgrade(skillTree.getHotkeySkill(2)), "前置技能未解锁时分数加成不应可升级");
+        check(skillTree.canUpgrade(skillTree.getHotkeySkill(1)), "加速应可升级");
+        check(skillTree.upgrade(1) && skillTree.getLevel(SkillTree.SPEED) == 1, "升级加速失败");
+        check(skillTree.getTotalLevels() == 1, "总等级统计不正确");
+        check(skillTree.canUpgrade(skillTree.getHotkeySkill(2)), "前置解锁后分数加成应可升级");
+        check(!skillTree.upgrade(7), "无效快捷键不应有效");
         System.out.println("PASS SkillTree (nodes=" + skillTree.getTree().getNodeCount() + ", depth=" + skillTree.getTree().getDepth() + ", leaves=" + skillTree.getTree().getLeafCount() + ")");
     }
 

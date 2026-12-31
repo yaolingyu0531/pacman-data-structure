@@ -59,6 +59,25 @@ public class Pacman {
         return false;
     }
 
+    /**
+     * 穿墙技能专用：朝 nextDir 方向跨进一格墙内，忽略普通 move 的墙检查。
+     * 只有目标在界内且是墙时才成功；步进后 dir 也会更新。
+     * @return 若真的移动了返回 true
+     */
+    public boolean forceMove(model.Map map) {
+        if (map == null) return false;
+        int nr = row + nextDirRow;
+        int nc = col + nextDirCol;
+        if (nr == row && nc == col) return false;
+        if (nr < 0 || nr >= map.getRows() || nc < 0 || nc >= map.getCols()) return false;
+        if (!map.isWall(nr, nc)) return false;
+        row = nr;
+        col = nc;
+        dirRow = nextDirRow;
+        dirCol = nextDirCol;
+        return true;
+    }
+
     public int getRow() { return row; }
     public int getCol() { return col; }
     public void setPosition(int row, int col) { this.row = row; this.col = col; }
