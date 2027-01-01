@@ -28,3 +28,7 @@ out/
 sources.txt
 test_sources.txt
 tests-sources.txt
+
+# Office 临时 / 锁定文件
+~$*
+.~lock.*

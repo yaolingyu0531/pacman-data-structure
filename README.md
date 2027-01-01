@@ -6,7 +6,9 @@
 >
 > [操作手册（Word）](doc/操作手册.docx) ｜ [操作手册 Markdown](doc/操作手册.md)
 >
-> GitHub 仓库：https://github.com/yaolingyu0531/pacman-data-structure ｜ [课程设计报告](doc/数据结构课程设计报告.docx) ｜ [报告 PDF](doc/数据结构课程设计报告.pdf)
+> 答辩材料：[答辩 PPT（简洁版）](doc/答辩PPT-简洁版.pptx) ｜ [3 分钟演讲稿](doc/答辩演讲稿-3分钟.docx) ｜ [PPT PDF](doc/答辩PPT-简洁版.pdf) ｜ [演讲稿 PDF](doc/答辩演讲稿-3分钟.pdf)
+>
+> GitHub 仓库：https://github.com/yaolingyu0531/pacman-data-structure （代码在 `master` 分支）｜ [课程设计报告](doc/数据结构课程设计报告.docx) ｜ [报告 PDF](doc/数据结构课程设计报告.pdf)
 
 ![Pac-Man 游戏运行画面](doc/screenshots/game-screen.png)
 
@@ -147,11 +149,16 @@ java -Djava.awt.headless=true -Dpacman.noSound=true -cp out GameSmokeTest
 java -Djava.awt.headless=true -Dpacman.noSound=true -cp out UiRenderTest doc/screenshots/game-screen.png
 ```
 
-## 答辩视频模板
+## 答辩材料
 
-- [答辩视频模板（Word）](doc/答辩视频模板.docx)：含 5 分 30 秒分镜表、口播逐字稿、3 分钟压缩版、PPT 顺序、答辩备问和录制检查清单
-- [答辩视频 PPT 模板](doc/答辩视频PPT模板.pptx)：7 页 16:9 幻灯片，每页带演讲者备注，可直接修改后录屏
-- PDF 预览：[答辩视频模板](doc/答辩视频模板.pdf)、[答辩视频 PPT 模板](doc/答辩视频PPT模板.pdf)
+当前推荐（约 3 分钟）：
+
+- [答辩 PPT（简洁版）](doc/答辩PPT-简洁版.pptx)：7 页 16:9，一页一个重点，备注栏自带逐页讲稿
+- [3 分钟答辩演讲稿](doc/答辩演讲稿-3分钟.docx)：时间分配、逐字稿、1 分钟极速版与上台前检查
+- PDF 预览：[答辩 PPT](doc/答辩PPT-简洁版.pdf)、[答辩演讲稿](doc/答辩演讲稿-3分钟.pdf)
+- 文字速览：[答辩演讲稿 Markdown](doc/答辩演讲稿-3分钟.md)
+
+更早的 5 分 30 秒长版仍保留在 `doc/`，作为历史参考：[答辩视频模板（Word）](doc/答辩视频模板.docx)、[答辩视频 PPT 模板](doc/答辩视频PPT模板.pptx)。
 
 ## 目录结构
 
@@ -165,7 +172,7 @@ java -Djava.awt.headless=true -Dpacman.noSound=true -cp out UiRenderTest doc/scr
 │   ├── model/        # 地图、豆子、Pacman、Ghost、排行榜、撤销栈
 │   └── view/         # Swing 界面：地图、角色、排行榜、技能树
 ├── tests/            # DataStructureTests / GameSmokeTest / UiRenderTest
-├── doc/              # 课程设计报告 + 答辩视频模板 + 操作手册 + 运行截图
+├── doc/              # 课程设计报告 + 答辩 PPT / 演讲稿 + 操作手册 + 运行截图
 ├── images/           # Pac-Man、幽灵与技能图标
 ├── sounds/           # 背景音乐
 ├── scripts/          # Windows、Linux / macOS 的编译 / 运行 / 测试脚本
